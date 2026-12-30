@@ -1,0 +1,10 @@
+# Dependencias y compilaciones
+node_modules/
+biblioteca-3d/dist/
+*.tsbuildinfo
+.DS_Store
+
+# Imágenes escaneadas originales de alta resolución (~1 GB cada carpeta; exceden límites de GitHub).
+# Las 354 versiones optimizadas para web (32 MB) sí se conservan en biblioteca-3d/public/covers/
+Portada-20261229T053740Z-1-001/
+imagenes/
